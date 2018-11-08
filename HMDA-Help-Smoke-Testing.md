@@ -8,14 +8,16 @@ This document is meant to provide general guidelines for running smoke tests for
 1. Verify your email address.
 	1. Navigate to https://hmda4.demo.cfpb.gov/auth/   
 	1. Login is username: keycloak / password: keycloak
+	1. Select Hmda2 from the dropdown menu in the top left corner.
 	1. Head to users in the left panel and search for the email domain 
-	1. Select the valid user, in the Details Section, turn Email Verified to ON and select Save
+	1. Select the valid user, in the Details Section, turn Email Verified to ON and select Save.
+	1. In the top right corner, select the Admin Hmda dropdown and sign out.
 1. Return to https://hmda4.demo.cfpb.gov/hmda-help/ and log into the platform.
 
 ## Search - Bank Information Data Model 
 
 1. Use any of the five fields to search for an institution.
-1. Select the “Search institutions” button
+1. Select the “Search institutions” button.
 1. Are you able to search for one of the respondent names in the data model link?
 1. Are you able to search for one of the email domains in the data model link?
 1. Are you able to search for one of the tax IDs in the data model link?
